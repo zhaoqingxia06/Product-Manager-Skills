@@ -1,6 +1,6 @@
 interface:
   display_name: "小青配图"
-  short_description: "为中文文章生成手绘配图与循环 SVG 动画，人物采用卷发圆框眼镜的空手母版"
-  default_prompt: "Use $xiao-qing-illustrations to 为这篇中文文章设计并生成几张手绘正文配图，使用卷发圆眼镜人物母版。"
+  short_description: "为中文文章生成小青手绘 SVG 配图或循环动画；小青的视线可按场景自然移动"
+  default_prompt: "Use $xiao-qing-illustrations to 为这篇中文文章设计并生成小青风格 SVG 正文配图；如需要动效，再按场景设计循环 SVG 动画。"
 policy:
   allow_implicit_invocation: true
