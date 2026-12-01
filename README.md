@@ -11,5 +11,6 @@
 | [软件埋点设计](skills/tracking-design/) | 根据产品原型图设计埋点事件 |
 | [软件看板设计](skills/user-behavior-tracking/) | 设计上线后的监测指标、统计口径和看板。 |
 | [行为监测](skills/tracktrack-behavior-monitor/) | 为已有产品设计并实现行为采集与监测。 |
+| [小青配图与循环动画](skills/xiao-qing-illustrations/) | 为中文文章设计小青手绘配图与循环 SVG 动画。 |
 
 打开对应目录中的 `SKILL.md`，结合产品背景和任务使用。
