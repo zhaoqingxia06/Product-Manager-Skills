@@ -1,6 +1,6 @@
 interface:
   display_name: "小青配图"
-  short_description: "为中文文章生成小青手绘 SVG 配图或循环动画；小青的视线可按场景自然移动"
-  default_prompt: "Use $xiao-qing-illustrations to 为这篇中文文章设计并生成小青风格 SVG 正文配图；如需要动效，再按场景设计循环 SVG 动画。"
+  short_description: "沿用小黑插画风格生成小青版中文配图；人物换为用户参考图，支持自然眼神动画与 SVG 输出"
+  default_prompt: "Use $xiao-qing-illustrations to 按小黑 Skill 的白底手绘风格，为这篇中文文章生成一张小青版插画。使用小青人物参考图，保持 16:9；需要动效时输出约 3 秒循环 SVG。"
 policy:
   allow_implicit_invocation: true
