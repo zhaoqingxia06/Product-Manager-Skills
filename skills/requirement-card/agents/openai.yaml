@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求卡"
+  short_description: "把一句产品想法写成有具体场景、用户价值和功能边界的中文需求卡"
+  default_prompt: "使用 $requirement-card，将我的产品想法整理成一张可直接评审的中文需求卡。"
