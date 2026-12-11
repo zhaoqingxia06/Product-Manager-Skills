@@ -13,5 +13,6 @@
 | [软件看板设计](skills/user-behavior-tracking/) | 设计上线后的监测指标、统计口径和看板。 |
 | [行为监测](skills/tracktrack-behavior-monitor/) | 为已有产品设计并实现行为采集与监测。 |
 | [小青配图与循环动画](skills/xiao-qing-illustrations/) | 沿用小黑原版画风与配图流程，仅替换为小青角色；插画交付 SVG，动图支持自然眼神循环。 |
+| [页面还原](skills/ui-reconstruction/) | 将网页或手机界面高保真还原为可编辑、可交互的纯前端 HTML 原型。 |
 
 打开对应目录中的 `SKILL.md`，结合产品背景和任务使用。
