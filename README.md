@@ -17,5 +17,6 @@
 | [页面还原](skills/ui-reconstruction/) | 将网页或手机界面高保真还原为可编辑、可交互的纯前端 HTML 原型。 |
 | [产品分析](skills/product-teardown/) | 从用户任务、证据和反例分析关键产品决策，比较竞品及产品演进。 |
 | [UX Design](skills/ux-design/) | 设计交互方案并实际走查原型，发现组件、操作流程与信息展示的问题，验证改进方案。 |
+| [人物风格库](skills/character-style/) | 选择并扩展人物风格，生成身份一致的角色图像、视频与封面素材。 |
 
 打开对应目录中的 `SKILL.md`，结合产品背景和任务使用。
