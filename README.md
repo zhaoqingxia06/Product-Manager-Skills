@@ -5,6 +5,7 @@
 | Skill | 用途 |
 | --- | --- |
 | [需求卡](skills/requirement-card/) | 将产品想法整理成可用于需求池或产品评审的中文需求卡。 |
+| [产品需求文档](skills/product-requirement-document/) | 编写需求背景、功能方案与埋点，明确界面交互和处理规则。 |
 | [产品介绍页](skills/product-intro-page/) | 策划、制作和验收产品宣传页。 |
 | [问卷分析](skills/survey-report-analysis/) | 分析问卷原始数据，生成可交互的 HTML 报告。 |
 | [问卷设计](skills/questionnaire-design/) | 设计、优化和检查用户调研问卷。 |
