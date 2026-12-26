@@ -17,5 +17,13 @@ description: 人物视觉风格库。用于选择已收录的人物风格、将�
 | 编号 | 风格 | 特点 | 适用 |
 | --- | --- | --- | --- |
 | 01 | 3D 黏土贴纸人偶（3D Clay Figurine） | 半写实、轻度 Q 版、哑光立体、白边 | 知识解说、人物故事、产品演示、视频封面。读 [01-clay-figurine.md](references/01-clay-figurine.md) |
+| 02 | 半写实 3D 数字人偶（Stylized Realistic 3D） | 逼真皮肤、衣料、自然身材；适度强化眉眼 | 个人 IP、时尚/科技产品封面。读 [02-stylized-realistic-3d.md](references/02-stylized-realistic-3d.md) |
+| 03 | 粗线条卡通头像（Bold-line Cartoon） | 粗圆线条、夸张眉眼、少色块 | 头像、表情、片头签名。读 [03-bold-line-cartoon.md](references/03-bold-line-cartoon.md) |
+| 04 | 扁平矢量插画（Flat Vector） | 几何色块、干净轮廓、无写实阴影 | 产品解说、流程、可编辑动效。读 [04-flat-vector.md](references/04-flat-vector.md) |
+| 05 | 赛璐璐动画（Cel-shaded Anime） | 清晰勾线、硬边块面阴影、动画表情 | 情景故事、动作分镜。读 [05-cel-shaded-anime.md](references/05-cel-shaded-anime.md) |
+| 06 | 分层纸雕剪贴（Paper Cutout） | 彩纸材质、叠层、切边、浅投影 | 知识可视化、温暖叙事、分层动画。读 [06-paper-cutout.md](references/06-paper-cutout.md) |
+| 07 | 复古像素角色（Pixel Art） | 可数像素网格、有限调色板、锐利边缘 | 游戏化演示、小尺寸角色和循环动画。读 [07-pixel-art.md](references/07-pixel-art.md) |
 
 用户明确要求新增风格时，在目录加入稳定编号和名称，为新风格建立独立参考文件；不改动已收录风格。仅加载所选风格的规则。
+
+用户要求对比多种风格时，使用同一母图、同一姿态、服装、视角、构图与背景；每个风格单独生成一张并按目录编号标记，便于横向确认。不得把个人参考图上传到公开规则仓库。
