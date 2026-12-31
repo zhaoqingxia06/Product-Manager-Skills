@@ -1,0 +1,13 @@
+interface:
+  display_name: 同样本对照评测
+  short_description: 按固定样本逐条比较模型、提示词或规则，定位真实改善、回退和失败原因
+  default_prompt: 用 $paired-output-eval 逐条对齐新旧结果，算出改善和回退，判断能否支持升级。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
